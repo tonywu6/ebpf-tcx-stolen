@@ -1,0 +1,9 @@
+{
+  "clangd.path": "clangd",
+  "clangd.arguments": ["-compile-commands-dir=build/"],
+  "files.associations": {
+    ".clang-format": "yaml",
+    ".clangd": "yaml"
+  },
+  "markdown.validate.enabled": false
+}

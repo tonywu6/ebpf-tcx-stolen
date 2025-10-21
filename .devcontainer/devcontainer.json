@@ -1,0 +1,16 @@
+{
+  "name": "C++",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "privileged": true,
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "EditorConfig.EditorConfig",
+        "esbenp.prettier-vscode",
+        "llvm-vs-code-extensions.vscode-clangd"
+      ]
+    }
+  }
+}
